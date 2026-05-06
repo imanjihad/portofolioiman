@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- INFO YANG BAKAL MUNCUL DI WHATSAPP -->
+    <title>Iman Jihad | Vibe Coder & Designer</title>
+    <meta name="description" content="AI Enthusiast, Graphic Designer, & Fullstack Vibe Coder. Let's collaborate!">
+    
+    <!-- GAMBAR THUMBNAIL WHATSAPP LU -->
+    <!-- Ganti link di bawah dengan link direct foto/banner lu -->
+    <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Thumbnail+Web+Iman+Jihad">
+    <meta property="og:title" content="Iman Jihad | Vibe Coder & Designer">
+    <meta property="og:description" content="AI Enthusiast, Graphic Designer, & Fullstack Vibe Coder. Let's collaborate!">
+    <meta property="og:type" content="website">
+
+    <!-- SCRIPT REDIRECT OTOMATIS (JEMBATAN) -->
+    <script>
+        // GANTI LINK DI BAWAH DENGAN LINK GOOGLE APPS SCRIPT LU YANG PANJANG ITU
+        const linkGAS = "https://script.google.com/macros/s/AKfycbzsphtK50aoJ2r0bHpbzEqlThY8Spl2BTxaGKkekS4J6h50LohvhQCG83gACt2U9h9O/exec";
+        
+        // Perintah untuk memindahkan pengunjung secepat kilat ke link GAS
+        window.location.replace(linkGAS);
+    </script>
+</head>
+<body style="background-color: #faf9f6; font-family: sans-serif; text-align: center; padding-top: 50px;">
+    <h2>Mengarahkan ke Portofolio... 🚀</h2>
+    <p>Kalau tidak diarahkan otomatis, <a href="https://script.google.com/macros/s/AKfycbzsphtK50aoJ2r0bHpbzEqlThY8Spl2BTxaGKkekS4J6h50LohvhQCG83gACt2U9h9O/exec">Klik di sini</a>.</p>
+</body>
+</html>
